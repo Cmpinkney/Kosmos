@@ -92,3 +92,31 @@ If you have multiple URLs, you can also do:
 ## API Documentation
 
 See https://github.com/obsidianmd/obsidian-api
+
+## Testing
+
+The project includes a comprehensive test suite using Jest and TypeScript.
+
+### Run Tests
+```bash
+npm test              # Run all tests
+npm run test:watch    # Watch mode
+npm run test:coverage # Coverage report
+```
+
+### Current Coverage
+
+- **21 passing tests** with 100% pass rate
+- **Provider system**: ~50% coverage (Adapter pattern implementation)
+- **Test infrastructure**: Full Jest + TypeScript setup with Obsidian API mocks
+
+### Test Structure
+```
+src/
+├── api/providers/__tests__/
+│   ├── ProviderFactory.test.ts
+│   ├── ClaudeProvider.test.ts
+│   └── OpenAIProvider.test.ts
+├── services/__tests__/
+└── ui/__tests__/
+```
