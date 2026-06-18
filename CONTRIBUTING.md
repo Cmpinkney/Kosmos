@@ -349,7 +349,7 @@ Contributors will be:
 
 - Check existing [Issues](https://github.com/Cmpinkney/kosmos/issues)
 - Ask in [Discussions](https://github.com/Cmpinkney/kosmos/discussions)
-- Email: your.email@example.com
+- Email: chrystal.pinkney@gmail.com
 
 ---
 
